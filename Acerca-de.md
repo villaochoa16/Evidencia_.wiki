@@ -1,0 +1,1 @@
+El proyecto consta de una aplicacion de escritorio la cual ayuda a administrar las citas de un consultorio.
